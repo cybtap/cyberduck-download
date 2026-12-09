@@ -1,5 +1,9 @@
 # Cyberduck 9.6.0.46406 Download for Windows — S3 and SFTP
 
+![version](https://img.shields.io/badge/version-9.6.0.46406-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-87.7_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Cyberduck is a file browser for remote storage. It speaks S3 and S3-compatible endpoints, OpenStack Swift, WebDAV, SFTP, FTP and the consumer clouds, and shows them all in the same Finder-like window. Uploads can be encrypted client-side with Cryptomator, versions and ACLs are editable from the inspector, and large transfers resume instead of restarting.
 
 Everything in the program hangs off a bookmark: a saved endpoint, credentials, protocol and optional path. There is no site manager separate from the browser window, and switching between an S3 bucket and an SFTP host is a double-click rather than a reconnect dialog.
@@ -49,7 +53,7 @@ Get-FileHash -Algorithm SHA256 <path-to-installer>
 4. There is no documented silent switch; for scripted rollouts use the `duck` CLI instead of the GUI.
 5. Store the secret key only in the bookmark, not in a shared profile. Bookmarks live under `%APPDATA%\Cyberduck`, and that folder is what gets copied between machines.
 
-## What it does
+## Key Features
 
 - S3, Swift, WebDAV, SFTP, FTP, Azure, Backblaze B2 and Google Drive in one client
 - Client-side encryption with Cryptomator vaults
