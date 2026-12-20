@@ -9,7 +9,7 @@ Cyberduck is a file browser for remote storage. It speaks S3 and S3-compatible e
 Everything in the program hangs off a bookmark: a saved endpoint, credentials, protocol and optional path. There is no site manager separate from the browser window, and switching between an S3 bucket and an SFTP host is a double-click rather than a reconnect dialog.
 
 <p align="center">
-  <a href="https://cyberduck.io/download/">
+  <a href="https://github.com/cybport/Cyberduck/releases/tag/v9.6.0.46406">
     <img src="https://img.shields.io/badge/DOWNLOAD-Cyberduck_9.6.0.46406-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Cyberduck">
   </a>
 </p>
