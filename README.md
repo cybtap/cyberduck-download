@@ -22,14 +22,6 @@ Everything in the program hangs off a bookmark: a saved endpoint, credentials, p
 | **Platform** | Windows 10, Windows 11 |
 | **License** | GPLv3 |
 
-## Download
-
-| Package | Link |
-|---|---|
-| **Cyberduck 9.6.0.46406** | [Download](https://cyberduck.io/download/) |
-
-The link opens the project's download page. The build at the top of it matches the version above and is untouched by this repository.
-
 ## Works with
 
 - Windows 11 (x64)
